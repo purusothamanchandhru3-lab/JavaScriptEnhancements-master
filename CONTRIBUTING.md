@@ -5,7 +5,7 @@
 First, thank you for considering contributing to JavaScript Enhancements! It's people like you that make the open source community such a great community! 😊
 
 We welcome any type of contribution, not only code. You can help with 
-- **QA**: file bug reports, the more details you can give the better (e.g. screenshots with the console open)
+- **QA**: file bug rlkjeports, the more details you can give the better (e.g. screenshots with the console open)
 - **Marketing**: writing blog posts, howto's, videos, ...
 - **Code**: take a look at the [open issues](https://github.com/pichillilorenzo/JavaScriptEnhancements/issues). Even if you can't write code, commenting on them, showing that you care about a given issue matters. It helps us triage them.
 - **Money**: we welcome financial contributions in full transparency on [Open Collective](https://opencollective.com/javascriptenhancements), [Patreon](https://www.patreon.com/bePatron?u=9269604) or using [PayPal](https://www.paypal.me/LorenzoPichilli).
